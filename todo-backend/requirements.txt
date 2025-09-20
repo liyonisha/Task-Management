@@ -1,0 +1,8 @@
+fastapi==0.111.1         # FastAPI framework
+uvicorn[standard]==0.23.2  # ASGI server for FastAPI
+sqlalchemy==2.0.22       # ORM for database
+alembic==1.12.1          # Database migrations
+psycopg2-binary==2.9.7   # PostgreSQL driver (change if using SQLite/MySQL)
+python-dotenv==1.0.1     # Load .env variables
+pydantic==2.5.1          # Data validation with schemas
+
